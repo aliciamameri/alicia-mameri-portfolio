@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio web d'Alicia Mameri — Étudiante en programmation informatique et développement web.">
+  <title data-i18n="pageTitle">Alicia Mameri — Portfolio Web</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- 1. En-tête et navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#accueil" class="logo-brand">
+        <img src="assets/logo.jpg" alt="Logo Alicia Mameri" class="nav-logo-img">
+      </a>
+
+      <div class="nav-controls">
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language to English" title="Changer de langue / Switch language">
+          EN
+        </button>
+
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Basculer entre le mode clair et sombre" title="Changer le thème">
+          🌙
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+          ☰ Menu
+        </button>
+      </div>
+
+      <nav id="nav-menu" class="nav-menu">
+        <ul>
+          <li><a href="#accueil" data-i18n="navHome">Accueil</a></li>
+          <li><a href="#a-propos" data-i18n="navAbout">À propos</a></li>
+          <li><a href="#parcours" data-i18n="navJourney">Études &amp; Expérience</a></li>
+          <li><a href="#competences" data-i18n="navSkills">Compétences</a></li>
+          <li><a href="#projets" data-i18n="navProjects">Projets</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Accueil (Héros) -->
+    <section id="accueil" class="hero">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="badge" data-i18n="heroBadge">Disponible pour un stage ou projets collaboratifs</p>
+          <h1 data-i18n="heroTitle">Bonjour, je suis <strong>Alicia Mameri</strong></h1>
+          <p class="subtitle" data-i18n="heroSubtitle">Étudiante en programmation informatique &amp; développement web</p>
+          <p class="intro" data-i18n="heroIntro">
+            Je conçois des interfaces web claires, accessibles et réactives, en alliant rigueur technique, structure sémantique et souci du détail visuel.
+          </p>
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary" data-i18n="ctaProjects">Voir mes projets</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="ctaContact">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="assets/profil.png" alt="Portrait d'Alicia Mameri" data-i18n-alt="profileAlt">
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. À propos -->
+    <section id="a-propos" class="section">
+      <div class="container">
+        <h2 data-i18n="aboutTitle">À propos</h2>
+        <div class="about-text">
+          <p data-i18n="aboutP1">
+            Étudiante en programmation informatique au Collège La Cité, je développe des applications web, mobiles et orientées objet. Mon parcours allie rigueur scientifique, créativité et logique de programmation afin de créer des interfaces soignées et faciles à utiliser.
+          </p>
+          <p data-i18n="aboutP2">
+            J'aime transformer une maquette ou un cahier des charges en une solution concrète, fluide sur ordinateur comme sur mobile. Je suis ouverte aux opportunités de stage et aux projets collaboratifs pour continuer à progresser sur le terrain.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Études & Expérience (Timeline verticale épurée) -->
+    <section id="parcours" class="section bg-alt">
+      <div class="container">
+        <div class="section-header-center">
+          <h2 data-i18n="journeyTitle">Études &amp; Expérience</h2>
+          <p class="section-subtitle" data-i18n="journeySubtitle">Mon parcours académique et professionnel</p>
+        </div>
+
+        <div class="journey-tabs" role="tablist" aria-label="Choisir une catégorie de parcours" data-i18n-aria="journeyTabsAria">
+          <button class="journey-tab active" type="button" data-tab="education" role="tab" aria-selected="true">
+            <span aria-hidden="true">🎓</span>
+            <span data-i18n="tabEducation">Études</span>
+          </button>
+          <button class="journey-tab" type="button" data-tab="work" role="tab" aria-selected="false">
+            <span aria-hidden="true">💼</span>
+            <span data-i18n="tabWork">Expérience</span>
+          </button>
+          <button class="journey-tab" type="button" data-tab="certificates" role="tab" aria-selected="false">
+            <span aria-hidden="true">📜</span>
+            <span data-i18n="tabCertificates">Certificats</span>
+          </button>
+        </div>
+
+        <div id="journey-timeline" class="timeline-vertical"></div>
+      </div>
+    </section>
+
+    <!-- 5. Compétences (8 compétences affichées) -->
+    <section id="competences" class="section">
+      <div class="container">
+        <h2 data-i18n="skillsTitle">Compétences</h2>
+        <ul class="skills-grid">
+          <li class="skill-card">
+            <h3 data-i18n="skill1Title">HTML5 Sémantique</h3>
+            <p data-i18n="skill1Desc">Structure claire, accessibilité, formulaires et validation W3C</p>
+          </li>
+          <li class="skill-card">
+            <h3 data-i18n="skill2Title">CSS3 &amp; Responsive Design</h3>
+            <p data-i18n="skill2Desc">Flexbox, CSS Grid, variables CSS et adaptation mobile</p>
+          </li>
+          <li class="skill-card">
+            <h3 data-i18n="skill3Title">JavaScript (ES6+)</h3>
+            <p data-i18n="skill3Desc">Manipulation du DOM, filtrage dynamique, événements et localStorage</p>
+          </li>
+          <li class="skill-card">
+            <h3 data-i18n="skill4Title">Git &amp; GitHub</h3>
+            <p data-i18n="skill4Desc">Suivi des versions, dépôt distant et publication GitHub Pages</p>
+          </li>
+          <li class="skill-card">
+            <h3 data-i18n="skill5Title">Développement Android</h3>
+            <p data-i18n="skill5Desc">Applications natives en Kotlin, activités et gestion d'état</p>
+          </li>
+          <li class="skill-card">
+            <h3 data-i18n="skill6Title">Programmation Objet (Java / C#)</h3>
+            <p data-i18n="skill6Desc">Classes, modélisation UML et logique applicative</p>
+          </li>
+          <li class="skill-card">
+            <h3 data-i18n="skill7Title">Bases de données &amp; Systèmes</h3>
+            <p data-i18n="skill7Desc">Requêtes SQL Server, environnement Linux et scripts Shell</p>
+          </li>
+          <li class="skill-card">
+            <h3 data-i18n="skill8Title">Outils de développement</h3>
+            <p data-i18n="skill8Desc">Visual Studio Code, IntelliJ, Android Studio et débogage</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Projets (générés et filtrés via js/script.js) -->
+    <section id="projets" class="section bg-alt">
+      <div class="container">
+        <h2 data-i18n="projectsTitle">Projets</h2>
+
+        <div class="filter-bar" role="group" aria-label="Filtrer les projets par catégorie" data-i18n-aria="filterAria">
+          <button class="filter-btn active" type="button" data-filter="tous" data-i18n="filterAll">Tous</button>
+          <button class="filter-btn" type="button" data-filter="HTML/CSS" data-i18n="filterHtmlCss">HTML / CSS</button>
+          <button class="filter-btn" type="button" data-filter="JavaScript" data-i18n="filterJs">JavaScript</button>
+          <button class="filter-btn" type="button" data-filter="Mobile & Objet" data-i18n="filterMobile">Mobile &amp; Objet</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-wrapper">
+        <h2 data-i18n="contactTitle">Contact</h2>
+        <p data-i18n="contactIntro">
+          Une question, un projet ou une opportunité de stage ? Écrivez-moi ou appelez-moi directement, ou utilisez le formulaire ci-dessous.
+        </p>
+
+        <div class="contact-actions">
+          <a href="mailto:mameri.alicia11@gmail.com" class="contact-card" aria-label="Envoyer un courriel à Alicia Mameri">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <span class="contact-info">
+              <strong data-i18n="contactEmailLabel">Courriel / Gmail</strong>
+              <span>mameri.alicia11@gmail.com</span>
+            </span>
+          </a>
+
+          <a href="tel:4389221907" class="contact-card" aria-label="Appeler Alicia Mameri au 438-922-1907">
+            <span class="contact-icon" aria-hidden="true">📞</span>
+            <span class="contact-info">
+              <strong data-i18n="contactPhoneLabel">Appeler</strong>
+              <span>438-922-1907</span>
+            </span>
+          </a>
+
+          <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Profil LinkedIn d'Alicia Mameri">
+            <span class="contact-icon" aria-hidden="true">💼</span>
+            <span class="contact-info">
+              <strong data-i18n="contactLinkedinLabel">LinkedIn</strong>
+              <span>linkedin.com</span>
+            </span>
+          </a>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="nom" data-i18n="labelName">Nom complet</label>
+            <input type="text" id="nom" name="nom" placeholder="Ex. Sarah Tremblay" data-i18n-placeholder="placeholderName" required>
+          </div>
+
+          <div class="form-group">
+            <label for="courriel" data-i18n="labelEmail">Adresse courriel</label>
+            <input type="email" id="courriel" name="courriel" placeholder="Ex. sarah@domaine.ca" data-i18n-placeholder="placeholderEmail" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-i18n="labelMessage">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Votre message (sauvegardé automatiquement en brouillon)..." data-i18n-placeholder="placeholderMessage" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" data-i18n="submitBtn">Envoyer le message</button>
+
+          <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p data-i18n="footerCopy">&copy; <span id="current-year">2026</span> Alicia Mameri — Fait avec HTML, CSS et JS.</p>
+      <ul class="social-links">
+        <li><a href="mailto:mameri.alicia11@gmail.com" data-i18n="footerEmail">Courriel</a></li>
+        <li><a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer" data-i18n="footerLinkedin">LinkedIn</a></li>
+        <li><a href="tel:4389221907" data-i18n="footerPhone">Téléphone</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Retour en haut de la page" title="Retour en haut">
+    ↑
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
